@@ -1,0 +1,51 @@
+{
+  "name": "RavenStack Dark",
+  "dataColors": [
+    "#6C5CE7",
+    "#00CEC9",
+    "#FD79A8"
+  ],
+  "background": "#252538",
+  "foreground": "#EAEAF2",
+  "tableAccent": "#6C5CE7",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#252538" } } }],
+        "border": [{ "show": false }],
+        "outspacePane": [{ "backgroundColor": { "solid": { "color": "#252538" } } }],
+        "legend": [{ "labelColor": { "solid": { "color": "#EAEAF2" } }, "fontSize": 12 }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#EAEAF2" } }, "fontSize": 12 }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#EAEAF2" } }, "fontSize": 12 }],
+        "data": [{ "labels": { "color": "#EAEAF2" } }],
+        "labels": [{
+          "color": { "solid": { "color": "#EAEAF2" } },
+          "fontFamily": "Segoe UI",
+          "fontSize": 12
+        }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#252538" } }, "transparency": 0 }]
+      }
+    }
+  },
+  "textClasses": {
+    "title": {
+      "color": "#EAEAF2",
+      "fontFace": "Segoe UI",
+      "fontSize": 12
+    },
+    "label": {
+      "color": "#EAEAF2",
+      "fontFace": "Segoe UI",
+      "fontSize": 12
+    },
+    "callout": {
+      "color": "#EAEAF2",
+      "fontFace": "Segoe UI",
+      "fontSize": 12
+    }
+  }
+}
